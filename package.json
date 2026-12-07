@@ -9,6 +9,6 @@
     "elm-watch": "^1.2.6",
     "prettier": "^3.8.1",
     "servor": "^4.0.2",
-    "terser": "^5.48.0"
+    "terser": "^5.51.3"
   }
 }
